@@ -1,0 +1,42 @@
+body{
+    height: 100vh;
+    display:flex;
+    flex-direction: column;
+}
+
+.container{
+
+    height:100vh;
+    
+
+     
+    
+ 
+   
+
+}
+.container .heder{
+    background-color:#27112A ;
+    height:20vh;
+}
+.container .main{
+    height: 80vh;
+    background-color:#C5BBCB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* position:relative; */
+   
+
+}
+.text {
+    width: 500px;
+    height: 450px;
+    background-color:white;
+    position:absolute; 
+    top:100px;
+}
+.text p, h1, h3, h4{
+    margin-top: 36px;
+    margin-left: 20px;
+}
