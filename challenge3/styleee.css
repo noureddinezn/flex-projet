@@ -1,0 +1,44 @@
+*{
+    margin:0;
+    padding :0;
+    box-sizing: border-box ;
+}
+.container{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+#img1{
+    width: 200px;
+    height:270px;
+}
+.info{
+    display: flex;
+}
+.text {
+    background-color: #CCCCCC;
+    width:450px
+}
+.text p, h2, h3, span{
+    margin-top: 5px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+
+}
+.text .review{
+    display: flex;
+    margin-bottom: 0;
+}
+.text p{
+      color: rgba(0, 0, 0, 0.35);
+}
+span{
+    color: rgba(0, 0, 0, 0.35);
+}
+.text .adress{
+
+}
+.img2{
+    width:50px;
+}
